@@ -1,0 +1,1 @@
+* [API](https://github.com/goal-own/go_common/blob/master/wiki/API.md)
